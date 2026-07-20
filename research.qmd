@@ -8,6 +8,10 @@ editor: visual
 
 ### **2026**
 
+**Yanto Chandra**, Guotong Liu (2026). Governing AI Use in Academia: A Virtue-Based Governance Perspective ***Data & Policy*** (Q2, IF: 2.6), Forthcoming
+
+Erica KM Lee, **Yanto Chandra** (2026). Mechanisms of Social Enterprise: Pathways to Building Capacity, Enhancing Capability, and Creating Sustainable Public Value ***Public Administration and Development*** (Q1, IF: 3.3), Forthcoming
+
 Stefan Feurriegel... **Yanto Chandra**... (2026). A Reporting Checklist for LLMs in Behavioural Science" ***Nature Human Behavior*** (Q1, IF: 15.9) <a href="https://doi.org/10.1038/s41562-026-02492-7" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm" style="padding: 0.15rem 0.5rem; font-size: 0.7rem; border-radius: 2rem; gap: 0.2rem; display: inline-flex; align-items: center;"> <i class="bi bi-file-earmark-pdf"></i> Published </a> <a href="https://llm-checklist.com/" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm" style="padding: 0.15rem 0.5rem; font-size: 0.7rem; border-radius: 2rem; gap: 0.2rem; display: inline-flex; align-items: center;"> <i class="bi bi-file-earmark-pdf"></i> LLM Checklist </a>
 
 Jianxiang Tan, **Yanto Chandra** (2026). AI Street Level Bureaucracy: Deployment and Preferences for Public Sector Employment ***International Public Management Journal*** (Q1, IF: 3.0) <a href="https://doi.org/10.1080/10967494.2026.2674551" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm" style="padding: 0.15rem 0.5rem; font-size: 0.7rem; border-radius: 2rem; gap: 0.2rem; display: inline-flex; align-items: center;"> <i class="bi bi-file-earmark-pdf"></i> Published </a>
