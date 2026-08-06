@@ -1,8 +1,6 @@
 project:
   type: website
   output-dir: docs
-  render:
-    - "!docs"
   
 execute: 
   freeze: auto
@@ -11,7 +9,7 @@ website:
   title: "Home"
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
   navbar:
-    title: Yanto Chandra 
+    title: Yanto Chandra
     left:
       - href: research.qmd
       
