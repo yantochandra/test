@@ -7,6 +7,8 @@ editor: visual
 
 Keynote Speaker, **International Social Innovation Research Conference (ISIRC) 2026***.* Title to be confirmed, Dec 2026, Hosted by Duy Tan University, Da Nang, Vietnam [<a href="https://www.isirc2026.org/"> <i class="bi bi-journal-bookmark"></i> Event </a>]{style="white-space: nowrap;"}
 
+Invited Speaker, Title: *TBC.* **AI & Public Policy International Conference,** 19-20 Nov 2026, Hosted by Nanyang Technological University, Singapore.
+
 Invited Panelist, **2026 Asia Pacific Policy Network (AP-PPN) Conference**. Titles: *How To Publish Successfully in Public Management and Administration & Special Issue on The Downsides of AI in the Public Administration and Development (The Editor's Forum)* May 2026, Zhou Enlai School of Government, Nankai University, Tianjin, China [<a href="https://www.ippapublicpolicy.org/announcement/call-for-papers-2026-asia-pacific-public-policy-network-agm-tianjin-china/1147"> <i class="bi bi-journal-bookmark"></i> Event `</a> `{=html}]{style="white-space: nowrap;"} [<a href="https://mp.weixin.qq.com/s/j8X1r2-K3OMSeTxfvZ3qrA"> <i class="bi bi-journal-bookmark"></i> News</a>]{style="white-space: nowrap;"}
 
 Invited Speaker, Title: *GPT as a New Research Infrastructure: Threats and Opportunities for Social Sciences.* May 2026, Hosted by Peking University School of Government, Beijing, China [<a href="https://mp.weixin.qq.com/s/Nbxsgd6kCD2CB5wRjMFBTg"> <i class="bi bi-journal-bookmark"></i> Event </a>]{style="white-space: nowrap;"}

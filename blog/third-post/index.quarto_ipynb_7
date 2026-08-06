@@ -29,7 +29,7 @@
         "\n",
         "Original dataset is here: [palmerpenguins on GitHub](https://github.com/allisonhorst/palmerpenguins)"
       ],
-      "id": "cb463aa6"
+      "id": "aa05e36b"
     },
     {
       "cell_type": "code",
@@ -56,7 +56,7 @@
         "import warnings\n",
         "warnings.filterwarnings('ignore')"
       ],
-      "id": "16ce8fc4",
+      "id": "b4a08844",
       "execution_count": null,
       "outputs": []
     },
@@ -68,7 +68,7 @@
         "penguins = load_penguins()\n",
         "penguins_clean = penguins.dropna()"
       ],
-      "id": "ff6f7dbf",
+      "id": "9d3538b7",
       "execution_count": null,
       "outputs": []
     },
@@ -81,7 +81,7 @@
         "sns.set_palette(\"husl\")\n",
         "sns.set_context(\"notebook\", font_scale=1.4)"
       ],
-      "id": "d9402462",
+      "id": "f4ff9592",
       "execution_count": null,
       "outputs": []
     },
@@ -96,7 +96,7 @@
         "    'Gentoo': '#45B7D1'   # Sky blue\n",
         "}"
       ],
-      "id": "f21e2a34",
+      "id": "789f67ed",
       "execution_count": null,
       "outputs": []
     },
@@ -118,7 +118,7 @@
         "ax1.legend(frameon=True, fancybox=True, shadow=True, fontsize=10)\n",
         "ax1.grid(True, alpha=0.5)"
       ],
-      "id": "4005bb2b",
+      "id": "ec09eced",
       "execution_count": null,
       "outputs": []
     },
@@ -139,7 +139,7 @@
         "ax3.set_title('Bill Length Distribution\\nSpecies Comparison', fontsize=12, fontweight='bold')\n",
         "ax3.grid(True, alpha=0.5, axis='y')"
       ],
-      "id": "cb359f35",
+      "id": "6d0a0bb9",
       "execution_count": null,
       "outputs": []
     },
@@ -152,7 +152,7 @@
         "metrics = ['bill_length_mm', 'bill_depth_mm', 'flipper_length_mm', 'body_mass_g']\n",
         "metric_labels = ['Bill Length (mm)', 'Bill Depth (mm)', 'Flipper Length (mm)', 'Body Mass (g)']"
       ],
-      "id": "ad655d2a",
+      "id": "130be2df",
       "execution_count": null,
       "outputs": []
     },
@@ -180,7 +180,7 @@
         "    \n",
         "    return cohens_d, ci_lower, ci_upper"
       ],
-      "id": "055c9a75",
+      "id": "79827b81",
       "execution_count": null,
       "outputs": []
     },
@@ -281,7 +281,7 @@
         "plt.tight_layout()\n",
         "plt.show()"
       ],
-      "id": "8729ec7a",
+      "id": "ca9f1c97",
       "execution_count": null,
       "outputs": []
     },
@@ -294,7 +294,7 @@
         "metrics = ['bill_length_mm', 'bill_depth_mm', 'flipper_length_mm', 'body_mass_g']\n",
         "metric_labels = ['Bill Length (mm)', 'Bill Depth (mm)', 'Flipper Length (mm)', 'Body Mass (g)']"
       ],
-      "id": "2bf1689c",
+      "id": "c64cfcb1",
       "execution_count": null,
       "outputs": []
     },
@@ -322,7 +322,7 @@
         "    \n",
         "    return cohens_d, ci_lower, ci_upper"
       ],
-      "id": "95a0a55e",
+      "id": "2ba74cc4",
       "execution_count": null,
       "outputs": []
     },
@@ -488,7 +488,7 @@
         "plt.tight_layout()\n",
         "plt.show()"
       ],
-      "id": "b83348d5",
+      "id": "bcc16071",
       "execution_count": null,
       "outputs": []
     }

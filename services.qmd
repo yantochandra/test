@@ -5,13 +5,13 @@ editor: visual
 
 ## **Regular Services**
 
-**Associate Editor,** ***Public Management Review***, 2026 - Present
+**Associate Editor,** ***Public Management Review*** (Q1, SSCI, IF: 5.2), 2026 - Present
 
-**Executive Editor,** ***Technology Forecasting and Social Change***, 2026 - Present
+**Executive Editor,** ***Technology Forecasting and Social Change*** (Q1, SSCI, IF: 13.5), 2026 - Present
 
-**Area Editor,** ***Data & Policy*** (Cambridge), 2025 - Present
+**Area Editor,** ***Data & Policy*** (Cambridge) (Q2, IF: 2.6), 2025 - Present
 
-**Associate Editor,** ***Journal of Public Affairs***, 2026 - Present
+**Associate Editor,** ***Journal of Public Affairs*** (Q3, IF: 1.7), 2026 - Present
 
 **Associate Editor,** ***Journal of Business Venturing Insights***, 2021 - Present
 
@@ -34,3 +34,5 @@ editor: visual
 **Scientific Committee Member,** ***Asian Association for Public Administration (AAPA) Conference 2026,*** Nanyang Technological University, Singapore [<a href="https://aapa.asia/2026/03/call-for-papers-save-the-date-2026-annual-conference-of-the-asian-association-for-public-administration/" target="_blank" rel="noopener" style="color: #856404; text-decoration: none;">⏳ Current</a>]{style="display: inline-block; background-color: #fff3cd; border: 1px solid #ffeeba; border-radius: 2rem; padding: 0.25rem 0.75rem; font-size: 0.875rem; font-weight: 500; white-space: nowrap;"}
 
 **Co-Chair,**  ***Special Interest Group (SIG) on Agile and Digital Transformation***, International Research Society for Public Management (IRSPM) [<a href="https://www.irspm.org/" target="_blank" rel="noopener" style="color: #856404; text-decoration: none;">⏳ Current</a>]{style="display: inline-block; background-color: #fff3cd; border: 1px solid #ffeeba; border-radius: 2rem; padding: 0.25rem 0.75rem; font-size: 0.875rem; font-weight: 500; white-space: nowrap;}
+
+**Scientific Committee,** International Research Society for Public Management (IRSPM) 2027 [<a href="https://www.irspm.org/" target="_blank" rel="noopener" style="color: #856404; text-decoration: none;">⏳ Current</a>]{style="display: inline-block; background-color: #fff3cd; border: 1px solid #ffeeba; border-radius: 2rem; padding: 0.25rem 0.75rem; font-size: 0.875rem; font-weight: 500; white-space: nowrap;}
