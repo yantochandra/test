@@ -1,7 +1,7 @@
 
 ---
 title: Yanto Chandra 蔡振榮
-subtitle: Computational | Experimental | Artefacts | Artistry
+subtitle: Computational | Experimental | Artistry
 image: profile.jpg
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
